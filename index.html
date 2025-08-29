@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Albar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Orbitron:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #000;
+        color: #fff;
+        font-family: "Montserrat", sans-serif;
+      }
+      h1 {
+        font-weight: 700;
+        font-size: 4rem;
+        line-height: 1.1;
+      }
+      h2 {
+        font-weight: 600;
+        font-size: 1.5rem;
+      }
+      p {
+        font-size: 1.1rem;
+      }
+      a {
+        color: #fff;
+        text-decoration: none;
+      }
+      a:hover {
+        color: #0dcaf0;
+      }
+
+      /* === NAVBAR STYLE LAMA === */
+      .navbar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 20px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: transparent;
+        z-index: 100;
+      }
+      .navbar .socials a {
+        margin-left: 20px;
+        font-size: 1.8rem;
+      }
+
+      /* === HERO WRAPPER === */
+      .hero-wrapper {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        padding: 0 100px;
+      }
+      .hero-old .tagline h1 {
+        font-size: 150px;
+        line-height: 1;
+      }
+      .hero-old .tagline p {
+        margin-top: 20px;
+        font-size: 20px;
+      }
+      .hero-old .tagline .line {
+        width: 670px;
+        height: 1px;
+        background-color: white;
+        margin: 20px 0;
+      }
+      .hero-old .tagline .icons img {
+        margin-right: 20px;
+      }
+      .hero-old .tagline .vector {
+        position: relative;
+        left: 100px;
+        top: -20px;
+      }
+
+      /* Foto Profil */
+      .hero-photo {
+        position: relative;
+      }
+      .hero-photo img {
+        height: 750px;
+        width: 550px;
+        object-fit: cover;
+      }
+      .hero-photo .line1,
+      .hero-photo .line2,
+      .hero-photo .line3 {
+        width: 433px;
+        height: 1px;
+        background-color: white;
+        position: absolute;
+        left: -100px;
+      }
+      .hero-photo .line1 {
+        top: 120px;
+      }
+      .hero-photo .line2 {
+        top: 125px;
+      }
+      .hero-photo .line3 {
+        top: 130px;
+      }
+
+      /* Project Card */
+      .project-card img {
+        border-radius: 8px;
+        transition: transform 0.3s;
+      }
+      .project-card img:hover {
+        transform: scale(1.05);
+      }
+
+      /* === RESPONSIVE === */
+      @media (max-width: 768px) {
+        .hero-wrapper {
+          flex-direction: column;
+          text-align: center;
+          padding: 20px;
+          gap: 40px; /* jarak vertikal */
+        }
+        .hero-old .tagline h1 {
+          font-size: 3rem;
+        }
+         .hero-old .tagline {
+          padding-top: 14rem;
+        }
+
+        .hero-old p {
+          font-size: 1rem;
+        }
+        .hero-old .line {
+          width: 100%;
+        }
+        .hero-old .vector {
+          display: none; /* <-- Vector hilang di mobile */
+        }
+        .hero-photo img {
+          width: 100%;
+          height: auto;
+        }
+        .hero-photo .line1,
+        .hero-photo .line2,
+        .hero-photo .line3 {
+          left: 50%;
+          transform: translateX(-50%);
+          width: 80%;
+        }
+
+        .navbar-brand img {
+          padding-top: 3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a class="navbar-brand" href="#">
+        <img src="Group 1.png" alt="" />
+      </a>
+      <div class="socials">
+        <a href="https://www.whatsapp.com/?lang=id_ID"
+          ><i class="bi bi-whatsapp"></i
+        ></a>
+        <a href="https://github.com/Albar72"><i class="bi bi-github"></i></a>
+        <a href="https://www.instagram.com/rydeditzz/"
+          ><i class="bi bi-instagram"></i
+        ></a>
+        <a href="https://www.threads.net"><i class="bi bi-threads"></i></a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-wrapper">
+      <!-- Text -->
+      <div class="hero-old">
+        <div class="tagline">
+          <h1>FRONT-END</h1>
+          <h1>AND DESIGNER</h1>
+        </div>
+
+        <img src="Vector.png" alt="" class="vector" />
+        <p>
+          My name is Radhitia Abdul Jabbar.<br />
+          I am a student, based in the field of front-end <br />
+          developer and designer. I am able to create <br />
+          a website that suits the client's brief and wishes
+        </p>
+        <div class="line"></div>
+        <div class="icons">
+          <img src="Group 2.png" alt="" />
+          <img src="Group 3.png" alt="" />
+          <img src="Group 4.png" alt="" />
+        </div>
+      </div>
+
+      <!-- Foto Profil -->
+      <div class="hero-photo">
+        <img src="Screenshot 2024-07-23 111623.png" alt="Foto Profil" />
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </section>
+
+    <!-- Project Web -->
+    <div class="container my-5">
+      <h1 class="text-center mb-4">PROJECT WEB</h1>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 project-card">
+          <a href="albar-tugas-pekanan1/index.html">
+            <img src="thumbnail-pekanan-1 1.png" class="img-fluid" alt="" />
+            <h2 class="mt-2">ORDER PAGE</h2>
+            <p>HTML</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <a href="bootstrapt2/index.html">
+            <img src="thumbnail-pekanan-4 1.png" class="img-fluid" alt="" />
+            <h2 class="mt-2">SIMPLE WEB</h2>
+            <p>HTML - CSS - BOOTSTRAP</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <a href="albar-tugas-pekanan2/index.html">
+            <img src="thumbail-pekanan-2 1.png" class="img-fluid" alt="" />
+            <h2 class="mt-2">LOGIN PAGE</h2>
+            <p>HTML - CSS</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <a href="albar-tugas-pekanan3/index.html">
+            <img src="thumbnail-pekanan-3 1.png" class="img-fluid" alt="" />
+            <h2 class="mt-2">RENTAL TRUCK WEB</h2>
+            <p>HTML - CSS - JAVASCRIPT</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <a
+            href="https://www.figma.com/design/EuycHUmU4vzY1txSPb9OKk/font?node-id=0-1"
+          >
+            <img
+              src="Screenshot 2024-07-25 080447 1.png"
+              class="img-fluid"
+              alt=""
+            />
+            <h2 class="mt-2">MOBILE WEB APP</h2>
+            <p>FIGMA</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <a
+            href="https://www.figma.com/design/SjbS8oB2QpjgewyTZOEmVD/TUGAS-SITEMAPS-COFFEE"
+          >
+            <img
+              src="Screenshot 2024-07-25 115624 1.png"
+              class="img-fluid"
+              alt=""
+            />
+            <h2 class="mt-2">ROLLING BEANS WEB</h2>
+            <p>FIGMA</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Design -->
+    <div class="container my-5">
+      <h1 class="text-center mb-4">PROJECT DESIGN</h1>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 project-card">
+          <img src="tugas b inggris 1.png" class="img-fluid" alt="" />
+          <h2 class="mt-2">ISLAMIC POSTER</h2>
+          <p>PHOTOSHOP</p>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <img
+            src="Screenshot 2023-11-23 040611 1.png"
+            class="img-fluid"
+            alt=""
+          />
+          <h2 class="mt-2">GUNDAM POSTER</h2>
+          <p>PHOTOSHOP - ILLUSTRATOR</p>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <img src="poster dakwah2 1.png" class="img-fluid" alt="" />
+          <h2 class="mt-2">DAKWAH POSTER</h2>
+          <p>PHOTOSHOP</p>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <img src="poster dakwah  1.png" class="img-fluid" alt="" />
+          <h2 class="mt-2">DAKWAH POSTER</h2>
+          <p>PHOTOSHOP</p>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <img src="poster baju 1.png" class="img-fluid" alt="" />
+          <h2 class="mt-2">CLOTHING ADVERTISING</h2>
+          <p>PHOTOSHOP</p>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <img src="poster makanan 1.png" class="img-fluid" alt="" />
+          <h2 class="mt-2">FOOD SALES</h2>
+          <p>PHOTOSHOP - ILLUSTRATOR</p>
+        </div>
+        <div class="col-md-6 col-lg-4 project-card">
+          <img
+            src="Screenshot 2024-09-20 093845.png"
+            class="img-fluid"
+            alt=""
+          />
+          <h2 class="mt-2">STUDIO PODCAST</h2>
+          <p>3D BLENDER</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-5 border-top">
+      <p class="h2">Radhitia Abdul Jabbar</p>
+      <p>
+        “I am a student, based in the field of front-end developer and designer.
+        I am able to create a website that suits the client's brief and wishes”
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

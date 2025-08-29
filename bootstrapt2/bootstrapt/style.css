@@ -1,0 +1,14 @@
+.img-carousel{
+    height: 80vh;
+    object-fit: cover;
+}
+
+i{
+    font-size: 3rem;
+    color: black;
+}
+
+.card-img-top{
+    height: 320px;
+    object-fit: cover;
+}
